@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroSync | Digital Growth Partner - Web Dev, SEO & Digital Marketing</title>
+    <meta name="description" content="Elevate your brand with AeroSync. Premium freelance web development, conversion-focused SEO, and ROI-driven digital marketing services.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Mouse Glow Element -->
+    <div class="mouse-glow" id="mouse-glow"></div>
+
+    <!-- Background Grid & Glow Orbs -->
+    <div class="bg-grid"></div>
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-bolt"></i></span>
+                AERO<span class="gradient-text">SYNC</span>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#portfolio" class="nav-link">Work</a>
+                <a href="#calculator" class="nav-link">Calculator</a>
+                <a href="#contact" class="nav-link nav-btn">Get Started</a>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="badge fade-in">
+                        <span class="badge-dot"></span> Available for New Projects
+                    </div>
+                    <h1 class="hero-title fade-in">
+                        Engineering Growth with <br>
+                        <span class="gradient-text-alt" id="typewriter-text">Web Dev</span>
+                    </h1>
+                    <p class="hero-subtitle fade-in">
+                        I bridge the gap between stunning design, high-performance code, and ROI-driven marketing. Together, we'll turn your traffic into customers and your visitors into advocates.
+                    </p>
+                    <div class="hero-actions fade-in">
+                        <a href="#contact" class="btn btn-primary">Start a Project <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#portfolio" class="btn btn-secondary">View Case Studies</a>
+                    </div>
+                    <!-- Trust Indicators -->
+                    <div class="hero-trust fade-in">
+                        <div class="trust-avatars">
+                            <span class="trust-avatar"><img src="images/client1.jpg" alt="Client Avatar"></span>
+                            <span class="trust-avatar"><img src="images/client2.jpg" alt="Client Avatar"></span>
+                            <span class="trust-avatar"><img src="images/client3.jpg" alt="Client Avatar"></span>
+                            <span class="trust-avatar-plus"><i class="fa-solid fa-plus"></i></span>
+                        </div>
+                        <div class="trust-text">
+                            <span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                            <p>Trusted by 40+ businesses worldwide (5.0 Avg Rating)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual fade-in">
+                    <div class="hero-card-container">
+                        <!-- Glassmorphic Card 1 -->
+                        <div class="floating-card c-seo">
+                            <div class="card-icon"><i class="fa-solid fa-chart-line"></i></div>
+                            <div class="card-info">
+                                <h4>Organic Traffic</h4>
+                                <p class="stat">+240% YoY</p>
+                            </div>
+                        </div>
+                        <!-- Glassmorphic Card 2 -->
+                        <div class="floating-card c-web">
+                            <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+                            <div class="card-info">
+                                <h4>Lighthouse Score</h4>
+                                <p class="stat">99/100</p>
+                            </div>
+                        </div>
+                        <!-- Glassmorphic Card 3 -->
+                        <div class="floating-card c-marketing">
+                            <div class="card-icon"><i class="fa-solid fa-funnel-dollar"></i></div>
+                            <div class="card-info">
+                                <h4>ROAS Campaign</h4>
+                                <p class="stat">4.8x Return</p>
+                            </div>
+                        </div>
+                        <!-- Hero Graphics / Visual Centerpiece -->
+                        <div class="hero-centerpiece">
+                            <div class="circle-dashed"></div>
+                            <div class="circle-solid"></div>
+                            <div class="main-avatar-container">
+                                <img src="images/portfolio_hero.jpg" alt="AeroSync Freelancer Profile Graphic" class="main-avatar">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Client Logo Bar -->
+            <div class="client-bar">
+                <p>Helping scale brands across the globe</p>
+                <div class="logo-slider">
+                    <div class="logo-track">
+                        <span><i class="fa-brands fa-google"></i> Google</span>
+                        <span><i class="fa-brands fa-shopify"></i> Shopify</span>
+                        <span><i class="fa-brands fa-aws"></i> AWS</span>
+                        <span><i class="fa-brands fa-stripe"></i> Stripe</span>
+                        <span><i class="fa-brands fa-digital-ocean"></i> DigitalOcean</span>
+                        <span><i class="fa-brands fa-hubspot"></i> Hubspot</span>
+                        <!-- Repeat for seamless looping -->
+                        <span><i class="fa-brands fa-google"></i> Google</span>
+                        <span><i class="fa-brands fa-shopify"></i> Shopify</span>
+                        <span><i class="fa-brands fa-aws"></i> AWS</span>
+                        <span><i class="fa-brands fa-stripe"></i> Stripe</span>
+                        <span><i class="fa-brands fa-digital-ocean"></i> DigitalOcean</span>
+                        <span><i class="fa-brands fa-hubspot"></i> Hubspot</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Counter Section -->
+        <section class="stats-section">
+            <div class="stats-grid">
+                <div class="stat-item reveal-on-scroll">
+                    <h3 class="stat-number" data-target="50">0</h3>
+                    <p class="stat-label">Projects Completed</p>
+                </div>
+                <div class="stat-item reveal-on-scroll">
+                    <h3 class="stat-number" data-target="98">0</h3>
+                    <p class="stat-label">Client Retention %</p>
+                </div>
+                <div class="stat-item reveal-on-scroll">
+                    <h3 class="stat-number" data-target="5">0</h3>
+                    <p class="stat-label">M+ Ad Spend Managed</p>
+                </div>
+                <div class="stat-item reveal-on-scroll">
+                    <h3 class="stat-number" data-target="3">0</h3>
+                    <p class="stat-label">Years of Engineering Growth</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section">
+            <div class="section-header reveal-on-scroll">
+                <span class="section-tag">What I Do</span>
+                <h2 class="section-title">Result-Oriented Digital Services</h2>
+                <p class="section-desc">I integrate web development, search optimization, and performance marketing to create cohesive, revenue-generating engines.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service 1: Web Development -->
+                <div class="service-card reveal-on-scroll">
+                    <div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3 class="service-title">Modern Web Development</h3>
+                    <p class="service-text">I build blazing-fast, custom websites tailored to convert. From high-end portfolios to headless e-commerce architectures, everything is crafted using SEO-friendly semantic code and cutting-edge tech.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-check"></i> Clean HTML5/CSS3 & Modern JS</li>
+                        <li><i class="fa-solid fa-check"></i> Webpack, Vite & Performance Tuning</li>
+                        <li><i class="fa-solid fa-check"></i> Headless & Jamstack Deployments</li>
+                        <li><i class="fa-solid fa-check"></i> Fully Responsive & Accessible (WCAG)</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-price">Starting from $1,200</span>
+                        <a href="#calculator" class="service-link">Estimate <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 2: SEO -->
+                <div class="service-card active reveal-on-scroll">
+                    <div class="service-badge">Most Popular</div>
+                    <div class="service-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                    <h3 class="service-title">Technical & Growth SEO</h3>
+                    <p class="service-text">Ranking #1 takes more than keywords. I offer comprehensive technical audits, backlink strategies, content blueprints, and programmatic SEO solutions that pull high-intent traffic directly from search engines.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-check"></i> In-depth Site Audit & Architecture</li>
+                        <li><i class="fa-solid fa-check"></i> Semantic Schema Markup Integration</li>
+                        <li><i class="fa-solid fa-check"></i> Speed Optimization & Core Web Vitals</li>
+                        <li><i class="fa-solid fa-check"></i> High-Domain Authority Link Building</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-price">Starting from $800/mo</span>
+                        <a href="#calculator" class="service-link">Estimate <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 3: Digital Marketing -->
+                <div class="service-card reveal-on-scroll">
+                    <div class="service-icon"><i class="fa-solid fa-bullhorn"></i></div>
+                    <h3 class="service-title">Performance Marketing</h3>
+                    <p class="service-text">Scale your acquisition channel with high-converting paid media campaigns. I construct target-focused funnels on Google Ads, Meta Ads, and LinkedIn, optimizing every dollar for maximum ROAS.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-check"></i> Google, Meta & LinkedIn Ad Setup</li>
+                        <li><i class="fa-solid fa-check"></i> Multi-stage Funnel Optimization</li>
+                        <li><i class="fa-solid fa-check"></i> High-converting Landing Page Designs</li>
+                        <li><i class="fa-solid fa-check"></i> Monthly Analytics & ROAS Reporting</li>
+                    </ul>
+                    <div class="service-footer">
+                        <span class="service-price">Starting from $1,000/mo</span>
+                        <a href="#calculator" class="service-link">Estimate <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section / Cross-discipline growth -->
+        <section id="about" class="about-section">
+            <div class="about-container">
+                <div class="about-visual reveal-on-scroll">
+                    <div class="image-wrapper">
+                        <img src="images/developer_avatar.jpg" alt="AeroSync Developer & Marketer Profile Photo" class="about-image">
+                        <div class="experience-badge">
+                            <span class="years">5+</span>
+                            <span class="exp-text">Years of Combined Expertise</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content reveal-on-scroll">
+                    <span class="section-tag">About Me</span>
+                    <h2 class="section-title">The Sweet Spot Between Code, SEO, and Sales</h2>
+                    <p class="about-paragraph">
+                        Most developers don't understand marketing. Most marketers don't understand code. Having built high-traffic platforms and managed performance budgets for years, I bridge this exact gap.
+                    </p>
+                    <p class="about-paragraph">
+                        My approach is highly technical and data-grounded: I analyze market signals, speed up your infrastructure, organize your SEO hierarchy, and construct marketing funnels that turn search engine clicks into real business revenue.
+                    </p>
+                    <div class="about-skills">
+                        <div class="skill-bar-container">
+                            <div class="skill-label">
+                                <span>Frontend & Backend Engineering</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="skill-track">
+                                <div class="skill-fill" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-label">
+                                <span>Technical SEO & Site Architecture</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-track">
+                                <div class="skill-fill" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-label">
+                                <span>Performance Ads & Conversion Funnels</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-track">
+                                <div class="skill-fill" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Case Studies -->
+        <section id="portfolio" class="portfolio-section">
+            <div class="section-header reveal-on-scroll">
+                <span class="section-tag">Recent Case Studies</span>
+                <h2 class="section-title">Real Work. Proven Outcomes.</h2>
+                <p class="section-desc">A selection of projects where technical design meets aggressive growth strategies.</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="portfolio-filters reveal-on-scroll">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="seo">SEO Optimization</button>
+                <button class="filter-btn" data-filter="marketing">Digital Marketing</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <!-- Case Study 1 -->
+                <div class="portfolio-item reveal-on-scroll" data-category="web">
+                    <div class="portfolio-img-container">
+                        <img src="images/portfolio1.jpg" alt="E-Commerce Architecture Platform">
+                        <div class="portfolio-overlay">
+                            <a href="#" class="portfolio-link-btn" aria-label="View Project Case Study"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">Web Development / Design</span>
+                        <h3 class="portfolio-title">HyperLux E-Commerce Hub</h3>
+                        <p class="portfolio-description">Crafting a custom fast e-commerce platform using vanilla frameworks resulting in stellar metrics.</p>
+                        <div class="portfolio-metrics">
+                            <div class="metric">
+                                <span class="metric-val">1.2s</span>
+                                <span class="metric-lbl">Page Load Time</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-val">+34%</span>
+                                <span class="metric-lbl">Conversion Rate</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case Study 2 -->
+                <div class="portfolio-item reveal-on-scroll" data-category="seo">
+                    <div class="portfolio-img-container">
+                        <img src="images/portfolio2.jpg" alt="SEO Campaign Metrics Graph">
+                        <div class="portfolio-overlay">
+                            <a href="#" class="portfolio-link-btn" aria-label="View Project Case Study"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">SEO Strategy</span>
+                        <h3 class="portfolio-title">SaaS Lead Generation Push</h3>
+                        <p class="portfolio-description">Restructured core index pages, added rich schema graphs, and launched a programmatic SEO campaign.</p>
+                        <div class="portfolio-metrics">
+                            <div class="metric">
+                                <span class="metric-val">+310%</span>
+                                <span class="metric-lbl">Organic Traffic</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-val">$0</span>
+                                <span class="metric-lbl">Ad Spend Saved</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case Study 3 -->
+                <div class="portfolio-item reveal-on-scroll" data-category="marketing">
+                    <div class="portfolio-img-container">
+                        <img src="images/portfolio3.jpg" alt="Performance Marketing Dashboard">
+                        <div class="portfolio-overlay">
+                            <a href="#" class="portfolio-link-btn" aria-label="View Project Case Study"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-category">Digital Marketing / Funnels</span>
+                        <h3 class="portfolio-title">Apex FinTech User Acquisition</h3>
+                        <p class="portfolio-description">Rebuilding a multi-stage funnel on Facebook and LinkedIn, optimizing custom audience parameters.</p>
+                        <div class="portfolio-metrics">
+                            <div class="metric">
+                                <span class="metric-val">4.5x</span>
+                                <span class="metric-lbl">Average ROAS</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-val">-42%</span>
+                                <span class="metric-lbl">Cost Per Lead</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonial-section">
+            <div class="section-header reveal-on-scroll">
+                <span class="section-tag">Client Feedback</span>
+                <h2 class="section-title">What Clients Say</h2>
+            </div>
+            
+            <div class="testimonial-slider-container reveal-on-scroll">
+                <div class="testimonial-track" id="testimonial-track">
+                    <!-- Card 1 -->
+                    <div class="testimonial-card">
+                        <div class="test-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="test-text">"Working with AeroSync completely revolutionized our site performance. Our lighthouse scores went from 40 to 98, and our organic search queries doubled within two months of launching!"</p>
+                        <div class="test-client">
+                            <img src="images/client1.jpg" alt="Sarah Miller">
+                            <div class="client-info">
+                                <span class="client-name">Sarah Miller</span>
+                                <span class="client-title">CTO, HyperLux Media</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="testimonial-card">
+                        <div class="test-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="test-text">"The blend of engineering skill and performance advertising is rare. AeroSync rebuilt our onboarding flow and set up our Meta pixel arrays. Our cost per acquisition plummeted by 40%."</p>
+                        <div class="test-client">
+                            <img src="images/client2.jpg" alt="Marcus Chen">
+                            <div class="client-info">
+                                <span class="client-name">Marcus Chen</span>
+                                <span class="client-title">Founder, Apex FinTech</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="testimonial-card">
+                        <div class="test-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="test-text">"Outstanding professionalism. The structured SEO roadmap they provided has added thousands of high-intent visitors. I highly recommend them for any technical business scaling."</p>
+                        <div class="test-client">
+                            <img src="images/client3.jpg" alt="Emma Watson">
+                            <div class="client-info">
+                                <span class="client-name">Emma Watson</span>
+                                <span class="client-title">Head of Growth, SaaSify</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-btn prev" id="prev-test" aria-label="Previous Testimonial"><i class="fa-solid fa-arrow-left"></i></button>
+                    <button class="slider-btn next" id="next-test" aria-label="Next Testimonial"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Cost Calculator (Interactive Widget) -->
+        <section id="calculator" class="calculator-section">
+            <div class="calculator-container reveal-on-scroll">
+                <div class="calc-info">
+                    <span class="section-tag">Interactive Estimate</span>
+                    <h2 class="section-title">Configure Your Plan & Estimate Budget</h2>
+                    <p class="section-desc">Select the exact growth services you require. Get a realistic baseline pricing estimate to initiate our scoping conversation.</p>
+                    
+                    <div class="calc-benefits">
+                        <div class="benefit-item">
+                            <span class="b-icon"><i class="fa-solid fa-shield-halved"></i></span>
+                            <div class="b-text">
+                                <h4>Fixed Pricing Options</h4>
+                                <p>No hidden variables or billing hourly surprises.</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <span class="b-icon"><i class="fa-solid fa-hourglass-half"></i></span>
+                            <div class="b-text">
+                                <h4>2-4 Week Deliverables</h4>
+                                <p>Agile sprints meant to drive immediate business value.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="calc-card">
+                    <h3>Select Services Needed:</h3>
+                    
+                    <div class="calc-form">
+                        <!-- Service Selectors -->
+                        <div class="calc-option active" data-price="1200" id="opt-web">
+                            <div class="opt-check"><i class="fa-solid fa-circle-check"></i></div>
+                            <div class="opt-content">
+                                <h4>Custom Web Development</h4>
+                                <p>Blazing-fast responsive site (Includes 5 pages)</p>
+                            </div>
+                            <span class="opt-val">+$1,200</span>
+                        </div>
+
+                        <div class="calc-option" data-price="800" id="opt-seo">
+                            <div class="opt-check"><i class="fa-solid fa-circle-check"></i></div>
+                            <div class="opt-content">
+                                <h4>Growth SEO Campaign</h4>
+                                <p>Audits, technical schema, keyword architecture (1 month)</p>
+                            </div>
+                            <span class="opt-val">+$800</span>
+                        </div>
+
+                        <div class="calc-option" data-price="1000" id="opt-marketing">
+                            <div class="opt-check"><i class="fa-solid fa-circle-check"></i></div>
+                            <div class="opt-content">
+                                <h4>Paid Ad & Funnel Setup</h4>
+                                <p>Meta & Google ads strategy, copy, launch (1 month)</p>
+                            </div>
+                            <span class="opt-val">+$1,000</span>
+                        </div>
+
+                        <!-- Project Scope Add-on -->
+                        <div class="scope-slider-container">
+                            <div class="slider-labels">
+                                <span>Pages / Complexity Add-on:</span>
+                                <span id="pages-count">1 Page</span>
+                            </div>
+                            <input type="range" min="1" max="15" value="1" class="calc-slider" id="calc-slider-pages">
+                        </div>
+
+                        <!-- Pricing Summary -->
+                        <div class="price-summary">
+                            <div class="price-row">
+                                <span>Estimated Investment:</span>
+                                <span class="estimated-price" id="total-price">$1,200</span>
+                            </div>
+                            <div class="price-row timeline">
+                                <span>Estimated Timeline:</span>
+                                <span class="estimated-timeline" id="total-timeline">2 Weeks</span>
+                            </div>
+                        </div>
+
+                        <a href="#contact" class="btn btn-primary btn-block" id="calc-cta-btn">Book Discovery Call with this Configuration</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="contact-grid reveal-on-scroll">
+                <div class="contact-info">
+                    <span class="section-tag">Let's Connect</span>
+                    <h2 class="section-title">Ready to Scale <br>Your Brand?</h2>
+                    <p class="section-desc">Drop me a line about your project objectives. I typically reply with a brief video breakdown of your site or marketing funnel within 24 hours.</p>
+                    
+                    <div class="contact-details">
+                        <div class="detail-item">
+                            <span class="d-icon"><i class="fa-solid fa-envelope"></i></span>
+                            <div class="d-text">
+                                <span class="lbl">Direct Email</span>
+                                <span class="val"><a href="mailto:hello@aerosync.growth">hello@aerosync.growth</a></span>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <span class="d-icon"><i class="fa-solid fa-location-dot"></i></span>
+                            <div class="d-text">
+                                <span class="lbl">Location</span>
+                                <span class="val">Dhaka, Bangladesh (Remote Worldwide)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-name">Your Name</label>
+                                <input type="text" id="form-name" required placeholder="e.g. John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Your Email</label>
+                                <input type="email" id="form-email" required placeholder="e.g. john@company.com">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-service">Primary Objective</label>
+                            <select id="form-service">
+                                <option value="web-development">Web Development</option>
+                                <option value="seo">SEO Optimization</option>
+                                <option value="marketing">Digital Marketing</option>
+                                <option value="full-growth">All-In-One Scale</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Tell Me About Your Business Goals</label>
+                            <textarea id="form-message" required rows="5" placeholder="Include links to your current website, ad channels, or target keywords if possible..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            Send Secure Message <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                        <div id="form-feedback" class="form-feedback"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-icon"><i class="fa-solid fa-bolt"></i></span>
+                    AERO<span class="gradient-text">SYNC</span>
+                </a>
+                <p class="footer-desc">High-speed development meets technical marketing strategies to compound enterprise growth.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#" aria-label="Twitter / X Profile"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" aria-label="Github Profile"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" aria-label="Dribbble Profile"><i class="fa-brands fa-dribbble"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-nav">
+                <h4>Navigation</h4>
+                <a href="#hero">Home</a>
+                <a href="#services">Services</a>
+                <a href="#about">About</a>
+                <a href="#portfolio">Work Case Studies</a>
+                <a href="#calculator">Price Estimator</a>
+            </div>
+
+            <div class="footer-nav">
+                <h4>Services</h4>
+                <a href="#services">Custom Web Apps</a>
+                <a href="#services">Growth Audit</a>
+                <a href="#services">Technical SEO Optimization</a>
+                <a href="#services">Funnel Strategy & Scaling</a>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4>Growth Dispatch</h4>
+                <p>Get a bi-weekly breakdown of growth hacks, SEO algorithms updates, and web speed techniques.</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Your work email..." required id="newsletter-email">
+                    <button type="submit" aria-label="Subscribe to newsletter"><i class="fa-solid fa-arrow-right"></i></button>
+                </form>
+                <div id="newsletter-feedback"></div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 AeroSync. All rights reserved. Built with speed and precision.</p>
+            <div class="bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
